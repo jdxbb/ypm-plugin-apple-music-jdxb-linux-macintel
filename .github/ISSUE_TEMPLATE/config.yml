@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 前往主仓库提交问题反馈 / Report Issues in Primary Repo
+    url: https://github.com/jdxbb/ypm-plugin-apple-music-jdxb/issues/new/choose
+    about: 请统一在主仓库提交 Bug 反馈或实机测试报告（表单中可选择 Linux x64 / macOS Intel 专用仓库）。
